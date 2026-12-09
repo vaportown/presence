@@ -1,3 +1,5 @@
+> **Retired 2026-12-09:** presence was the idle-detection CLI that Oh's host-run used. Oh is retired, so presence is no longer maintained and its Homebrew formula is removed.
+
 # presence
 
 [![CI](https://github.com/hraness/presence/actions/workflows/ci.yml/badge.svg)](https://github.com/hraness/presence/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
