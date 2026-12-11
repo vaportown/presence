@@ -1,4 +1,4 @@
-> **Retired 2026-12-09:** presence was the idle-detection CLI that Oh's host-run used. Oh is retired, so presence is no longer maintained and its Homebrew formula is removed.
+> **Retired 2026-12-09:** presence was the idle-detection CLI that Oh's host-run used. Oh is retired, so presence is no longer maintained and its Homebrew formula is removed. Active macOS and CLI tooling for coding agents continues at [Vapor](https://vapor.town) ([vaportown/vapor](https://github.com/vaportown/vapor)).
 
 # presence
 
